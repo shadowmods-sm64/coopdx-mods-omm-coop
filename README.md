@@ -1,4 +1,5 @@
-# OMM Rebirth
+# OMM Coop
+A fork of OMM Rebirth that adds captures from the original OMM
 
 ### sm64coopdx version required: `v1.5.1`
 
@@ -6,6 +7,7 @@
 - PeachyPeach
 - Isaac
 - Prince Frizzy
+- Shadowmods-sm64
 
 ### Play testers:
 - JokerFactor
